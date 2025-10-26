@@ -1,0 +1,1 @@
+The provided content lists the dates for which Google Cloud Platform release notes are available. The dates range from September 14, 2025, to October 16, 2025. The content does not include the actual details of the release notes, only the dates of their publication.
